@@ -1,15 +1,15 @@
 {
-  "version": "2.1.2",
-  "min_version": "2.0.1",
-  "released": "2026-11-19",
+  "version": "2.2.0",
+  "min_version": "2.2.0",
+  "released": "2026-12-06",
   "platforms": {
     "windows": {
-      "version": "2.1.2",
-      "min_version": "2.1.1",
+      "version": "2.2.0",
+      "min_version": "2.2.0",
       "available": true,
       "url": "https://github.com/intisariapps-com/intisariShortMovie/releases/latest/download/intisariShortMovie-windows.zip",
-      "sha256": "62bad7c07705dd3fa768bfaf0adf9dba27c57b8b9e6f4de574b96a156d6b4519",
-      "size_mb": 238.12,
+      "sha256": "2e4a3b3ab93840ee36513b9b2529c469fbdaee85b964fd2060e906c65aa78c20",
+      "size_mb": 274.65,
       "setup_url": "https://github.com/intisariapps-com/intisariShortMovie/releases/latest/download/intisariShortMovie-Setup.exe"
     },
     "mac_arm64": {
@@ -39,5 +39,5 @@
       "zip_size_mb": 243.05
     }
   },
-  "notes": "Rilis v2.1.1 (Multi-JSON Storyboard Merge, Audio JSON & Gemini Video Engine): Penggabungan multi-file storyboard JSON otomatis; Navigasi Video Studio pada command dock; Pengelolaan cookie sesi Gemini lokal & sinkronisasi cache; Gemini Image-to-Video dengan deteksi batas kuota cerdas; Standarisasi aset kanonis ADEGAN_XXX dan paket plugin multi-provider PROVIDER_PACKS."
+  "notes": "Rilis v2.2.0 (Multi-Chrome Headless Engine, CapCut rp.db Indexer & Audio AI Verification): Integrasi penuh Multi-Chrome Headless Google Flow terbundel di installer Windows (3-tier entitlements, validasi sc_tag, failover adegan, circuit breaker 90s & Netscape cookie auto-sync); CapCut rp.db Zero-CSV Asset Indexer, UI Split Studio Convert Draft CapCut, sentralisasi Audio_Library & pengunduh SFX CC0 1-klik; Audio AI Verification v1.1.0 (Dual-WER + normalisasi Indonesia), Targeted Slice ASR Recovery & Smart Preprocessing -16 LUFS; Pemisahan Gallery Shorts, FlowAutoBridge Lean Importer & plugin CapCut Editing Director v1.9.0 / Project Manager v2.1.0."
 }
