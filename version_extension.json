@@ -1,6 +1,6 @@
 {
-  "extension_version": "3.1.0",
-  "extension_notes": "Native Same-Origin Google Flow HD Extraction & Dual-Tier Fallback Auto-Upscaler (v3.1.0)",
-  "extension_sha256": "1902a9e46a05f4407ef27bb0e2a3157860a49cdf6640175305258bfa1b9a2c9a",
-  "extension_size_bytes": 361872
+  "extension_version": "3.3.0",
+  "extension_notes": "Lean Importer Mode (.json/.txt/.md), Native Master HD =s0 + Lanczos Auto-Upscaler, Dynamic Aspect Ratio CapCut, Auto-Save Disk-First <-> Export ZIP, & Anti-Split-Brain Timeline Sync (v3.3.0)",
+  "extension_sha256": "6fe82a5d4672f41ebd92d00b229b7a2097faaf412b979c1b5b5668ccf8a9175d",
+  "extension_size_bytes": 380828
 }

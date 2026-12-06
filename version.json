@@ -13,30 +13,30 @@
       "setup_url": "https://github.com/intisariapps-com/intisariShortMovie/releases/latest/download/intisariShortMovie-Setup.exe"
     },
     "mac_arm64": {
-      "version": "2.1.0",
+      "version": "2.0.1",
       "min_version": "2.0.1",
       "available": true,
       "dmg_name": "intisariShortMovie-mac-arm64.dmg",
-      "dmg_url": "https://github.com/intisariapps-com/intisariShortMovie/releases/download/v2.1.0/intisariShortMovie-mac-arm64.dmg",
-      "url": "https://github.com/intisariapps-com/intisariShortMovie/releases/download/v2.1.0/intisariShortMovie-mac-arm64.zip",
-      "sha256": "cd9e045364952abe99927a048326ca23a7b980205d90a722f6731f2aaff6d7e1",
-      "size_mb": 202.08,
+      "dmg_url": "https://github.com/intisariapps-com/intisariShortMovie/releases/download/v2.0.1/intisariShortMovie-mac-arm64.dmg",
+      "url": "https://github.com/intisariapps-com/intisariShortMovie/releases/download/v2.0.1/intisariShortMovie-mac-arm64.zip",
+      "sha256": "c75c479d343a890005bbac5589f55a5199502759355b23d0be89e0cf634ef1d3",
+      "size_mb": 191.45,
       "zip_name": "intisariShortMovie-mac-arm64.zip",
-      "zip_sha256": "d8011670d0df52e2aedf2ac78d9f1a34549dd1a7c964d966f21067005db69577",
-      "zip_size_mb": 189.57
+      "zip_sha256": "e9676dfcc31236d5f6fab01114e0f27efa77cbf397335648f1101cdde2c48ee7",
+      "zip_size_mb": 182.17
     },
     "mac_x86": {
       "version": "2.0.1",
       "min_version": "2.0.1",
       "available": true,
       "dmg_name": "intisariShortMovie-mac-x86.dmg",
-      "dmg_url": "https://github.com/intisariapps-com/intisariShortMovie/releases/download/v2.1.0/intisariShortMovie-mac-x86.dmg",
-      "url": "https://github.com/intisariapps-com/intisariShortMovie/releases/download/v2.1.0/intisariShortMovie-mac-x86.zip",
-      "sha256": "9bbb0764890577bba3cc4c67b9b9612ebe7ced68cffd353a46b011e43b7c284b",
-      "size_mb": 260.38,
+      "dmg_url": "https://github.com/intisariapps-com/intisariShortMovie/releases/download/v2.0.1/intisariShortMovie-mac-x86.dmg",
+      "url": "https://github.com/intisariapps-com/intisariShortMovie/releases/download/v2.0.1/intisariShortMovie-mac-x86.zip",
+      "sha256": "0f45d5efae87aff501457888f48abc0baa5bc4fc14718c383c9fd93604f873b3",
+      "size_mb": 252.28,
       "zip_name": "intisariShortMovie-mac-x86.zip",
-      "zip_sha256": "305b51b5fb77ffa26632d0120c6236d7bcb723bd6bf7239b083525fe3dfcd6cd",
-      "zip_size_mb": 243.05
+      "zip_sha256": "83d8efa251d2fe7743ca92ed067db06a8f971a898ea6684e112ebb03f3830c2f",
+      "zip_size_mb": 235.02
     }
   },
   "notes": "Rilis v2.2.0 (Multi-Chrome Headless Engine, CapCut rp.db Indexer & Audio AI Verification): Integrasi penuh Multi-Chrome Headless Google Flow terbundel di installer Windows (3-tier entitlements, validasi sc_tag, failover adegan, circuit breaker 90s & Netscape cookie auto-sync); CapCut rp.db Zero-CSV Asset Indexer, UI Split Studio Convert Draft CapCut, sentralisasi Audio_Library & pengunduh SFX CC0 1-klik; Audio AI Verification v1.1.0 (Dual-WER + normalisasi Indonesia), Targeted Slice ASR Recovery & Smart Preprocessing -16 LUFS; Pemisahan Gallery Shorts, FlowAutoBridge Lean Importer & plugin CapCut Editing Director v1.9.0 / Project Manager v2.1.0."
