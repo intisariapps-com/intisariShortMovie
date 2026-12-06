@@ -1,15 +1,15 @@
 {
-  "version": "2.2.0",
+  "version": "2.2.1",
   "min_version": "2.2.0",
   "released": "2026-12-06",
   "platforms": {
     "windows": {
-      "version": "2.2.0",
+      "version": "2.2.1",
       "min_version": "2.2.0",
       "available": true,
       "url": "https://github.com/intisariapps-com/intisariShortMovie/releases/latest/download/intisariShortMovie-windows.zip",
-      "sha256": "2e4a3b3ab93840ee36513b9b2529c469fbdaee85b964fd2060e906c65aa78c20",
-      "size_mb": 274.65,
+      "sha256": "d703bc47bb8cba6439ae981d702bdec5a3daa70d0834bf08f595ae107db84f75",
+      "size_mb": 274.66,
       "setup_url": "https://github.com/intisariapps-com/intisariShortMovie/releases/latest/download/intisariShortMovie-Setup.exe"
     },
     "mac_arm64": {
@@ -39,5 +39,5 @@
       "zip_size_mb": 235.02
     }
   },
-  "notes": "Rilis v2.2.0 (Multi-Chrome Headless Engine, CapCut rp.db Indexer & Audio AI Verification): Integrasi penuh Multi-Chrome Headless Google Flow terbundel di installer Windows (3-tier entitlements, validasi sc_tag, failover adegan, circuit breaker 90s & Netscape cookie auto-sync); CapCut rp.db Zero-CSV Asset Indexer, UI Split Studio Convert Draft CapCut, sentralisasi Audio_Library & pengunduh SFX CC0 1-klik; Audio AI Verification v1.1.0 (Dual-WER + normalisasi Indonesia), Targeted Slice ASR Recovery & Smart Preprocessing -16 LUFS; Pemisahan Gallery Shorts, FlowAutoBridge Lean Importer & plugin CapCut Editing Director v1.9.0 / Project Manager v2.1.0."
+  "notes": "Rilis Patch v2.2.1 (Modern Windows Explorer Dialog & Native File Picker Hotfix): Memperbaiki error HTTP 500 No module named 'tkinter' pada tombol Pilih Naskah & Simpan Video di paket .exe dengan fallback otomatis PowerShell; Upgrade dialog Pilih Folder ke Windows 11 Modern Explorer lengkap dengan Quick Access, address bar & zero-flicker CREATE_NO_WINDOW; Penyelarasan tautan macOS v2.0.1 dan bundel FlowAutoBridge v3.3.0."
 }
